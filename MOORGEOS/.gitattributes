@@ -1,0 +1,4 @@
+# GOC-Quellen als C zaehlen lassen (GitHub-Sprachanzeige).
+# Nur fuer MOORGEOS/, das Rust/Godot-Wurzelprojekt bleibt unberuehrt.
+*.goc linguist-language=C
+*.goh linguist-language=C

@@ -1,4 +1,4 @@
-# GeoMoorhuhn lite – Quellstand
+# Hühnerjagd lite – Quellstand (bis 0.7 GeoMoorhuhn lite, 0.8 umbenannt, 0.8.1 Hühner hellgelb)
 
 ## Plattform und bestätigter Ausgangsstand
 

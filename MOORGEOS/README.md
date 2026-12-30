@@ -1,15 +1,17 @@
-# GeoMoorhuhn lite
+# Hühnerjagd lite
 
 Eigenständiges natives GOC-Spielprojekt für **PC/GEOS 2.x und höher bis FreeGEOS**.
 
-**Zuletzt vom Anwender im Emulator bestätigt:** Version 0.7 wurde erfolgreich gebaut und getestet. Das schnellere Fallen (18 statt 12 Pixel pro Animationstakt) und das kräftige schwarze X als Trefferzeichen funktionieren im Emulator. Die Treffer-/Fall-/Respawn-Funktion aus v0.6 war bereits zuvor im Emulator geprüft.
+**Version 0.8.1 (Testpaket, 29. Dezember 2026):** Nur Farbänderung auf Wunsch des Anwenders, der 0.8 funktional bestätigt hat („lieber hellgelber als grün, es geht aber alles!“): Hühner jetzt mit hellgelbem Körper und lachsorangen Flügeln statt grün, in Spiel und Icon; Magenta-Kamm mit drei kurzen Spitzen und alles Übrige unverändert. **Version 0.8** brachte den neuen sichtbaren Namen **Hühnerjagd lite** (bis 0.7 „GeoMoorhuhn lite“) und eigene Hühnerfarben in Spiel und Icon, KI-Zeile und ESC-Schließen im Info-Fenster, echte Hilfe `HUEHNH.000` (F1 / „?“ über die Oberfläche, gehört nach `USERDATA\HELP`), `GSEndString()` am Ende der Logo-GString gegen Schraffur/Absturz beim zweiten Info-Öffnen, sprechende Namen und erklärende Kommentare. Spielablauf unverändert gegenüber 0.7. Installation: `fertig/moorgeos.geo` nach `WORLD` (ersetzt die alte Fassung gleichen Namens und Tokens), `fertig/HUEHNH.000` nach `USERDATA\HELP`. Upload erst nach dem Retest des Anwenders; die Umbenennung des GitHub-Repositories (Vorschlag: `huehnerjagd-lite`) erfolgt erst nach seiner Freigabe.
+
+**Zuletzt vom Anwender bestätigt:** Version 0.8 geht vollständig (nur die grüne Hühnerfarbe gefiel weniger, daher 0.8.1 hellgelb). Version 0.7 wurde erfolgreich gebaut und getestet. Das schnellere Fallen (18 statt 12 Pixel pro Animationstakt) und das kräftige schwarze X als Trefferzeichen funktionieren im Emulator. Die Treffer-/Fall-/Respawn-Funktion aus v0.6 war bereits zuvor im Emulator geprüft.
 
 > Dieses Projekt ist nicht für GeoWorks 1.x / PC/GEOS 1.x bestimmt.
 
 ## Version 0.4 – bestätigter Funktionsstand
 
 - Spielfläche mit Himmel, Boden und Sonne.
-- Drei Moorhuhn-Sprites als 52 × 70 Pixel große, unkomprimierte 4-bpp-Bitmaps mit 1-bpp-Maske.
+- Drei Hühner-Sprites als 52 × 70 Pixel große, unkomprimierte 4-bpp-Bitmaps mit 1-bpp-Maske.
 - Maske und Pixeldaten sind zeilenweise verschachtelt (pro Zeile 7 Byte Maske, danach 26 Byte Pixeldaten).
 - Drei bewegte Vögel mit individuellen X-/Y-Positionen und Bewegungsrichtungen.
 - Mausgesteuertes Zielen mit Fadenkreuz.
@@ -76,4 +78,4 @@ Details zu den Änderungen und den noch offenen Prüfpunkten stehen in [CHANGELO
 
 ## Abgrenzung und Rechte
 
-GeoMoorhuhn lite ist ein eigenständiges Spielprojekt. Die Verwendung von Moorhuhn-Motiven oder -Ressourcen setzt voraus, dass deren Nutzungsrechte geklärt sind. Die im Projekt enthaltenen selbst erstellten Grafiken und das JM-Logo sind getrennt von etwaigen Rechten an Marken oder Original-Spielinhalten zu betrachten.
+Hühnerjagd lite ist ein **inoffizielles, nicht kommerzielles Fanprojekt**, inspiriert von klassischen Moorhuhn-Spielen. Es besteht **keine Verbindung zum Rechteinhaber der Moorhuhn-Marke (ak tronic Software & Services GmbH)** und keine Verbindung zu den Herstellern der originalen Moorhuhn-Spiele. Der Programmcode und die Grafiken dieses Projekts sind eigenständig erstellt; es werden **keine Originalgrafiken und keine Originalsounds** der Moorhuhn-Spiele verwendet. Die Schuss- und Stimmeffekte erzeugt das Programm aus den GEOS-Instrumenten `IP_GUNSHOT` und `IP_CHOIR_AAHS`. „Moorhuhn“ ist eine Marke ihres jeweiligen Rechteinhabers; der Name wird hier nur zur Beschreibung des Fanprojekts verwendet.

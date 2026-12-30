@@ -1,6 +1,6 @@
 name moorgeos.app
 
-longname "GeoMoorhuhn lite"
+longname "H\237hnerjagd lite"
 
 tokenchars "MHun"
 tokenid 16506

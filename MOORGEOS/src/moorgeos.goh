@@ -15,7 +15,8 @@
     @instance word MGBI_bird0Y = 66;
     @instance word MGBI_bird1Y = 82;
     @instance word MGBI_bird2Y = 56;
-    /* 0=flying, 1=falling, 2=hidden during the respawn pause. */
+    /* Bird states, named in moorgeos.goc: BIRD_FLYING (0),
+     * BIRD_FALLING (1), BIRD_WAITING (2, hidden respawn pause). */
     @instance byte MGBI_bird0State = 0;
     @instance byte MGBI_bird1State = 0;
     @instance byte MGBI_bird2State = 0;

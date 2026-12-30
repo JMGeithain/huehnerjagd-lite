@@ -7,7 +7,7 @@ Ein kleines natives FreeGEOS-Zielschießspiel mit eigener, einfacher Grafik. Der
 ## Runde
 
 - Eine Runde dauert zunächst 60 Sekunden.
-- Es gibt drei bewegte Moorhuhn-Sprites auf einer Wiese.
+- Es gibt drei bewegte Hühner-Sprites auf einer Wiese.
 - Ein Klick innerhalb der Trefferfläche zählt als Treffer und bringt 10 Punkte.
 - Ein Klick außerhalb des Ziels zählt als Fehlschuss.
 - Bei einem Treffer ertönt neben dem Schussgeräusch ein kurzer synthetischer Stimmeffekt. Das getroffene Huhn fällt sichtbar nach unten, verschwindet nach dem Aufkommen kurz und erscheint danach an einer anderen Startposition wieder. Die anderen Hühner fliegen währenddessen weiter.

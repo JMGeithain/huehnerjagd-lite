@@ -1,5 +1,8 @@
 # MHLIB
 
+**Hilfe neu gesetzt (2. Januar 2027):** Inhaltsverzeichnis mit eingerückten blauen Pfeilen, Schrift und Abstände wie in den Originalhilfen. Die Taste F1 und das Fragezeichen öffnen sie wie bisher. Am Programm ändert sich nichts, es genügt, `fertig/HUEHNH.000` nach `USERDATA\HELP` zu kopieren. Der Text steht in `MOORGEOS/hilfe/huehnerjagd.txt`, gebaut wird mit
+`python3 MOORGEOS/tools/hilfe.py MOORGEOS/hilfe/huehnerjagd.txt "Hühnerjagd Hilfe" fertig/HUEHNH.000`.
+
 ![](godot/icon.png)
 
 A project to make the old classic Moorhuhn Games playable

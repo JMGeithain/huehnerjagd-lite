@@ -12,7 +12,7 @@
 - Info-Fenster: exakt „Programmiert mit Hilfe von KI (Muse, ChatGPT und Claude)“ als letzte Zeile vor OK, Versionsanzeige 0.8, übrige Info-Inhalte und Logo unverändert.
 - ESC schließt jetzt nur das Info-Fenster (`@VMO_CANCEL` am einzigen OK-Knopf, wie bei den Schwester-Apps); OK schließt wie bisher.
 - Logo-GString mit `GSEndString()` abgeschlossen (Maske und Pixeldaten unverändert) gegen Schraffur/Absturz beim zweiten Öffnen der Info.
-- Echte Hilfe `HUEHNH.000` („Hühnerjagd Hilfe“, Quelle `hilfe/HILFE-VORSCHLAG.TXT`) nach `USERDATA\HELP`; F1 und „?“ laufen über die Oberfläche (`ATTR_GEN_HELP_FILE`/`ATTR_GEN_HELP_CONTEXT` TOC), kein doppeltes Hilfe-Menü.
+- Echte Hilfe `HUEHNH.000` („Hühnerjagd Hilfe“, Quelle `hilfe/huehnerjagd.txt`) nach `USERDATA\HELP`; F1 und „?“ laufen über die Oberfläche (`ATTR_GEN_HELP_FILE`/`ATTR_GEN_HELP_CONTEXT` TOC), kein doppeltes Hilfe-Menü.
 - Sprechende Variablennamen (u. a. `crosshairCenterX/Y`, `previousCrosshairX/Y`, `shotHitBird`, `anyBirdFallingOrWaiting`, `scoreDigitIndex`), benannte Konstanten für Huhn-Zustände und Fall-Animation (`BIRD_FLYING/FALLING/WAITING`, `BIRD_FALL_STEP`, `BIRD_GROUND_Y`, `BIRD_WAIT_TICKS`) und erklärende Kommentare der Programmierschritte; bestehende Kommentare erhalten, Spielverhalten unverändert.
 - `MOORGEOS/.gitattributes`: `.goc`/`.goh` als C zählen lassen, nur für diesen Ordner.
 - README: Hinweis auf inoffizielles, nicht kommerzielles Fanprojekt, inspiriert von klassischen Moorhuhn-Spielen, ohne Verbindung zum Rechteinhaber der Moorhuhn-Marke (ak tronic Software & Services GmbH), eigener Code und eigene Grafiken, keine Originalgrafiken/-sounds.

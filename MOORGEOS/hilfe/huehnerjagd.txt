@@ -1,0 +1,22 @@
+# TOC | Hühnerjagd lite – Hilfe
+Drei Hühner fliegen über die Wiese. Triff so viele wie möglich, bevor die Zeit um ist.
+Inoffizielles, nicht kommerzielles Fanprojekt, inspiriert von klassischen Moorhuhn-Spielen, mit eigenem Code und eigenen Grafiken, ohne Originalgrafiken oder Originalsounds und ohne Verbindung zum Rechteinhaber der Moorhuhn-Marke.
+> So geht es -> Spiel
+> Punkte, Fehler und Zeit -> Punkte
+
+# Spiel | So geht es
+1. Klick ins Spielfeld. Der erste Klick startet die Runde und die Uhr.
+2. Ziel mit dem Fadenkreuz und klick. Jeder Klick ist ein Schuss.
+3. Nach 60 Sekunden ist die Runde vorbei.
+**Die Hühner**
+* Sie fliegen jede Sekunde einen Schritt weiter und prallen an den Rändern ab.
+* Ein getroffenes Huhn bekommt ein schwarzes X und fällt in die Wiese. Kurz danach taucht es an einer anderen Stelle wieder auf.
+* Fallende und versteckte Hühner kann man nicht noch einmal treffen.
+**Noch eine Runde:** Wähle im Menü **Spiel** den Punkt **Neues Spiel** und klick ins Feld, wenn du bereit bist.
+
+# Punkte | Punkte, Fehler und Zeit
+Die Anzeigetafel oben links zeigt Punkte, Fehler und die Restzeit.
+* **TREFFER!** bringt 10 Punkte.
+* **DANEBEN** zählt als Fehler. Die Anzeige geht bis 99.
+* **SPIEL VORBEI** erscheint, wenn die Zeit um ist.
+F1 oder das Fragezeichen zeigt diese Hilfe.
